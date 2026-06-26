@@ -124,5 +124,5 @@ Real-time traffic dashboard integrating Azure Maps API with live congestion data
 ---
 
 <div align="center">
-  <i>Open to full-time SDE / ML roles · Graduating June 2026 · Based in Pune, India</i>
+  <i>Open to full-time SDE / ML / AI roles · Based in Pune, India</i>
 </div>
