@@ -102,7 +102,7 @@ Real-time traffic dashboard integrating Azure Maps API with live congestion data
 
 ## 🏆 Highlights
 
-- 📄 **IEEE Published** — ML research at OTCON-2025 (95% accuracy autism detection)
+- 📄 **IEEE Publisher** — [Profile](https://ieeexplore.ieee.org/author/572283329861055)
 - ☁️ **AWS Certified Solutions Architect**
 - 🏅 **IBM Full Stack Developer** Master Program
 - 💼 **Internship** @ Prime Global Workforce — shipped production website (500+ monthly visitors)
