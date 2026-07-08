@@ -89,16 +89,6 @@ Real-time traffic dashboard integrating Azure Maps API with live congestion data
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rushabhrode&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=rushabhrode&theme=tokyonight&hide_border=true" height="150" alt="GitHub streak"/>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="divider gif"/>
-</div>
 
 ## 🏆 Highlights
 
