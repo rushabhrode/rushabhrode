@@ -1,118 +1,270 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Rushabh+%F0%9F%91%8B;Full-Stack+Engineer+%7C+ML+Researcher;IEEE-Published+%7C+AWS+Certified;Building+end-to-end+AI+systems" alt="Typing SVG" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:6366F1,100:22D3EE&text=Rushabh%20Rode&fontColor=FFFFFF&fontSize=58&fontAlignY=34&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20%C2%B7%20Data%20%C2%B7%20AI&descSize=18&descAlignY=54&animation=fadeIn" alt="header"/>
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="480" alt="coding gif"/>
+
+<a href="https://rushabhrode.vercel.app">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1100&color=22D3EE&center=true&vCenter=true&width=780&lines=I+build+things+end+to+end.;Backend+%E2%86%92+Pipelines+%E2%86%92+Interfaces+%E2%86%92+Ship.;IEEE-Published+%C2%B7+AWS+Certified+Solutions+Architect;95%25-accuracy+ML+model+%C2%B7+500%2B+user+production+app;Open+to+full-time+roles+%C2%B7+Graduating+June+2026" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://rushabhrode.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117"/></a>
+<a href="https://www.linkedin.com/in/rushabhrode"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117"/></a>
+<a href="mailto:rushabhrode@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/></a>
+<a href="https://ieeexplore.ieee.org/author/572283329861055"><img src="https://img.shields.io/badge/IEEE_XPLORE-00629B?style=for-the-badge&logo=ieee&logoColor=white&labelColor=0D1117"/></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=rushabhrode&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge" alt="views"/>
+<a href="https://github.com/rushabhrode?tab=followers"><img src="https://img.shields.io/github/followers/rushabhrode?label=FOLLOWERS&style=for-the-badge&color=22D3EE&labelColor=0D1117&logo=github"/></a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:6366F1,100:22D3EE"/>
+
+## `>` whoami
+
+```ts
+const rushabh = {
+  role:      "Software Engineer — full-stack, data, and ML",
+  education: "B.Tech Computer Engineering @ VIT Pune · CGPA 8.69 · '26",
+  shipped:   ["IEEE-published ML model (95%)", "Production app, 500+ users",
+              "Medallion lakehouse on AWS", "Deterministic tax engine (0.0015% error)"],
+  currently: "A quant screener ranking all 500 Nifty stocks",
+  believes:  "Correctness before cleverness. Test the thing that looks right.",
+  location:  "Pune, India · open to relocate",
+  status:    "OPEN TO FULL-TIME ROLES 🟢"
+};
+```
+
+I don't stay in one lane. I've trained models that got peer-reviewed, built Spark pipelines on Kubernetes, shipped a Spring Boot backend, and designed the React front end that consumed it. The through-line is that I like owning a system from raw input to the screen someone actually looks at.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,100:6366F1"/>
+
+## `>` arsenal
+
+<div align="center">
+
+**Languages & Core**
+
+<img src="https://skillicons.dev/icons?i=python,java,ts,js,cpp,postgres,mysql,mongodb&theme=dark" />
+
+**Backend, Data & ML**
+
+<img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,django,pytorch,tensorflow,sklearn,flask&theme=dark" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite,redux,figma&theme=dark" />
+
+**Cloud & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,github,vercel&theme=dark" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat-square&logo=delta&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Anthropic_API-D97757?style=flat-square&logo=anthropic&logoColor=white&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white&labelColor=0D1117"/>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:6366F1,100:22D3EE"/>
+
+## `>` featured builds
+
+<div align="center">
+
+<a href="https://github.com/rushabhrode/twotowerRAG">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rushabhrode&repo=twotowerRAG&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&icon_color=22D3EE&border_color=1F2937&hide_border=false"/>
+</a>
+<a href="https://github.com/rushabhrode/code-review-assistant">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rushabhrode&repo=code-review-assistant&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&icon_color=22D3EE&border_color=1F2937&hide_border=false"/>
+</a>
+
+<a href="https://github.com/rushabhrode/pipeline-builder">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rushabhrode&repo=pipeline-builder&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&icon_color=22D3EE&border_color=1F2937&hide_border=false"/>
+</a>
+<a href="https://github.com/rushabhrode/library-system">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=rushabhrode&repo=library-system&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&icon_color=22D3EE&border_color=1F2937&hide_border=false"/>
+</a>
+
 </div>
 
 <br/>
 
-<div align="center">
+<details open>
+<summary><h3>🔬 &nbsp;Autism Detection via Eye Tracking &nbsp;<img src="https://img.shields.io/badge/IEEE_OTCON--2025-00629B?style=flat-square&logo=ieee&logoColor=white&labelColor=0D1117"/> <img src="https://img.shields.io/badge/95%25_accuracy-22D3EE?style=flat-square&labelColor=0D1117"/></h3></summary>
 
-🎓 **B.Tech Computer Engineering @ VIT Pune** · CGPA 8.69 &nbsp;|&nbsp; 📄 **IEEE-Published ML Researcher** &nbsp;|&nbsp; ☁️ **AWS Certified Solutions Architect**
+**The problem** — ASD screening bottlenecks on scarce clinical expertise. Gaze patterns carry real signal, but raw eye-tracking video is high-dimensional and noisy.
 
-</div>
+**What I built** — A two-stage pipeline: **ResNet18** as a frozen feature extractor over gaze-trace frames, then a **Random Forest** on the resulting embeddings. I deliberately chose the hybrid over end-to-end deep learning — the dataset was small, and the tree ensemble gave both better generalisation *and* interpretable feature importance, which matters when the output is a clinical signal.
 
----
+**Outcome** — 95% classification accuracy, peer-reviewed and presented at **IEEE OTCON-2025**.
 
-Full-stack engineer and ML researcher with production experience across React, Next.js, Spring Boot, and AWS. Built and deployed real systems used by real users — from a 500+ visitor company website to a 95%-accurate autism detection model published at IEEE OTCON-2025. Many of my best projects are private — see my [portfolio](https://rushabhrode.vercel.app) for the full picture.
+`PyTorch` `ResNet18` `Random Forest` `Computer Vision` `scikit-learn`
 
----
+</details>
 
-## 🛠 Tech Stack
+<details>
+<summary><h3>🏗️ &nbsp;Teams Data Platform — Medallion Lakehouse &nbsp;<img src="https://img.shields.io/badge/PySpark_·_EKS_·_Terraform-E25A1C?style=flat-square&labelColor=0D1117"/></h3></summary>
 
-**Languages**
+*Built during a Citi-hosted engineering workshop.*
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+**The problem** — Operational data arriving in inconsistent shapes, with no historical tracking and no reliable serving layer for the app team.
 
-**Frameworks & Libraries**
+**What I built** — Full medallion architecture in **PySpark**: Bronze for immutable raw capture, Silver for conformed and deduplicated entities, Gold for aggregated marts. Spark jobs run on **AWS EKS**, infrastructure is fully declarative in **Terraform**, and curated marts serve out of **Aurora PostgreSQL** to a **React 19** front end.
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+**Outcome** — A reproducible layered pipeline with a hard contract between engineering and the consumer app — reprocessing any layer can't corrupt the one beneath it.
 
-**Cloud & DevOps**
+`PySpark` `AWS EKS` `Terraform` `Aurora PostgreSQL` `React 19`
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+</details>
 
----
+<details>
+<summary><h3>📊 &nbsp;StIndicator500 — Quant Screener &nbsp;<img src="https://img.shields.io/badge/IN_PROGRESS-6366F1?style=flat-square&labelColor=0D1117"/></h3></summary>
 
-## 🚀 Featured Projects
+**What it does** — Ranks all **Nifty 500** stocks on momentum, volatility, and trend factors.
 
-> 💼 I work on several private and production projects — visit my **[portfolio](https://rushabhrode.vercel.app)** to see the full range.
+**The interesting part** — It isn't the scoring, it's the data quality. My first pipeline run flagged ABFRL with an absurd momentum score. It wasn't a real return — it was a corporate demerger. Raw price history lies. I'm building a corporate-actions adjustment layer so every factor is computed on a genuinely continuous series, because a ranking system nobody can trust is worse than no ranking system at all.
 
-### 🧠 [twotowerRAG](https://github.com/rushabhrode/twotowerRAG)
-Two-tower retrieval-augmented generation system for semantic search and document Q&A. Retriever and reader towers trained and served independently, with a Python/FastAPI backend and TypeScript/React frontend.
+`Python` `pandas` `yfinance` `factor modelling` `time-series QA`
 
-`Python` `FastAPI` `TypeScript` `React` `RAG` `AI`
+</details>
 
----
+<details>
+<summary><h3>🧮 &nbsp;Deterministic Tax Engine &nbsp;<img src="https://img.shields.io/badge/0.0015%25_error-22D3EE?style=flat-square&labelColor=0D1117"/></h3></summary>
 
-### 🔬 Autism Detection via Eye Tracking *(IEEE OTCON-2025)*
-Two-stage ML pipeline using ResNet18 for deep feature extraction from eye-tracking frames + Random Forest classifier to detect autism spectrum disorder from gaze patterns. **95% classification accuracy.** Published at IEEE OTCON-2025.
+**The problem** — LLMs are wrong about tax arithmetic in ways that are expensive and invisible. Tax is a rule system, not a language problem.
 
-`Python` `TensorFlow` `ResNet18` `Random Forest` `Computer Vision`
+**What I built** — A pure-Python computation engine for **FY 2025-26** with rules encoded explicitly and **12 pytest cases** pinning known-good outputs, plus a `pdfplumber` extractor that parses Form 16 PDFs into structured input. LLM components stay strictly outside the calculation boundary.
 
----
+**Outcome** — Testing against a real Form 16 surfaced **three genuine bugs**. Post-fix, old-regime output lands within **0.0015%** of the government-computed figure.
 
-### 🔍 [code-review-assistant](https://github.com/rushabhrode/code-review-assistant)
-AI-powered code review tool that analyses pull requests and automatically surfaces issues, style violations, and improvement suggestions.
+`Python` `pytest` `pdfplumber` `Rule Engines` `TDD`
 
-`TypeScript` `Node.js` `AI` `Developer Tooling`
+</details>
 
----
+<details>
+<summary><h3>🧠 &nbsp;twotowerRAG — Retrieval-Augmented Generation</h3></summary>
 
-### 📚 [library-system](https://github.com/rushabhrode/library-system)
-Full-stack library management platform with JWT auth, role-based access (admin/member), 10+ REST APIs, and Docker containerisation. Automates inventory, borrow/return workflows, and overdue tracking.
+**The problem** — Naive RAG couples retrieval and generation, so you can't scale, measure, or debug either one independently.
 
-`React.js` `Java` `Spring Boot` `MongoDB` `Docker` `JWT`
+**What I built** — A **two-tower architecture**: query and document encoders trained and served separately, with document embeddings precomputed and indexed offline so query-time cost stays flat as the corpus grows. FastAPI service layer, TypeScript/React front end.
 
----
+**Outcome** — Semantic search and document Q&A where retrieval quality is measurable in isolation from generation quality.
 
-### 🚦 Traffic Monitoring System
-Real-time traffic dashboard integrating Azure Maps API with live congestion data and auto-refreshing visualisations. Deployed on AWS EC2 with PM2 for zero-downtime operation.
+`Python` `FastAPI` `Vector Search` `TypeScript` `React`
 
-`Node.js` `Express.js` `Azure Maps API` `AWS EC2`
+</details>
 
----
+<details>
+<summary><h3>🗂️ &nbsp;More builds</h3></summary>
 
+<br/>
 
-## 🏆 Highlights
+| Project | What it does | Stack |
+|:--|:--|:--|
+| [**code-review-assistant**](https://github.com/rushabhrode/code-review-assistant) | LLM-powered PR reviewer surfacing issues, style violations, and suggested fixes | `TypeScript` `Gemini API` `Node.js` |
+| [**pipeline-builder**](https://github.com/rushabhrode/pipeline-builder) | Visual DAG construction for data workflows | `TypeScript` `React` |
+| [**library-system**](https://github.com/rushabhrode/library-system) | Full-stack platform — JWT auth, RBAC, 10+ REST endpoints, Dockerised | `Java` `Spring Boot` `React` `MongoDB` |
+| [**cold-email-generator**](https://github.com/rushabhrode/cold-email-cover-letter-generator) | Context-aware outreach generator on the Anthropic API | `Next.js` `Tailwind` `shadcn/ui` |
+| **Traffic Monitoring Dashboard** | Live congestion visualisation on Azure Maps, PM2 for zero-downtime restarts | `Node.js` `Azure Maps` `AWS EC2` |
+| [**job-tracking-extension**](https://github.com/rushabhrode/job-tracking-extension) | Chrome extension that auto-logs job applications | `JavaScript` `Chrome APIs` |
 
-- 📄 **IEEE Publisher** — [Profile](https://ieeexplore.ieee.org/author/572283329861055)
-- ☁️ **AWS Certified Solutions Architect**
-- 🏅 **IBM Full Stack Developer** Master Program
-- 💼 **Internship** @ Prime Global Workforce — shipped production website (500+ monthly visitors)
-- 🎖️ **NCC Corporal** · **SWDC Secretary** @ VIT Pune (led 200+ volunteers)
+</details>
 
----
+> 💡 &nbsp;Several projects are private or client-owned — my **[portfolio](https://rushabhrode.vercel.app)** has the full picture.
 
-## 📫 Get in Touch
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,100:6366F1"/>
+
+## `>` the numbers
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rushabhrode.vercel.app-6366F1?style=flat&logo=vercel&logoColor=white)](https://rushabhrode.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-rushabhrode-181717?style=flat&logo=github)](https://github.com/rushabhrode)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/rushabhrode)
-[![Email](https://img.shields.io/badge/Email-rushabhrode@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rushabhrode@gmail.com)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rushabhrode&show_icons=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&icon_color=22D3EE&border_color=1F2937&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushabhrode&layout=compact&langs_count=8&bg_color=0D1117&title_color=6366F1&text_color=C9D1D9&border_color=1F2937"/>
+
+<br/>
+
+<img height="170" src="https://streak-stats.demolab.com?user=rushabhrode&background=0D1117&stroke=1F2937&ring=6366F1&fire=22D3EE&currStreakLabel=6366F1&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&border=1F2937"/>
+
+<br/><br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=rushabhrode&bg_color=0D1117&color=C9D1D9&line=6366F1&point=22D3EE&area=true&area_color=6366F1&hide_border=false&border_color=1F2937"/>
+
+<br/>
+
+<img width="98%" src="https://github-profile-trophy.vercel.app/?username=rushabhrode&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8"/>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:6366F1,100:22D3EE"/>
+
+## `>` how I work
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🎯 Correctness first
+
+The tax engine has 12 tests because a wrong number that *looks* right is the worst possible output. The screener is deliberately blocked on data quality for the same reason.
+
+</td>
+<td width="33%" valign="top">
+
+### ⚙️ Deterministic where it can be
+
+Rule-based logic stays out of LLM reach. Models are for language; arithmetic belongs in code you can test and reproduce.
+
+</td>
+<td width="33%" valign="top">
+
+### 🧱 Layers with contracts
+
+Bronze/Silver/Gold isn't ceremony. It's so reprocessing one stage can never quietly corrupt the one beneath it.
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,100:6366F1"/>
+
+## `>` credentials
 
 <div align="center">
-  <i>Open to full-time SDE / ML / AI roles · Based in Pune, India</i>
+
+| | |
+|:--:|:--|
+| 📄 | **IEEE-Published** — OTCON-2025, autism detection via eye tracking |
+| ☁️ | **AWS Certified Solutions Architect** |
+| 🏅 | **IBM Full Stack Developer** — Master Program |
+| 💼 | **SDE Intern**, Prime Global Workforce — shipped a production site serving 500+ monthly visitors |
+| 🎖️ | **NCC Corporal** · **SWDC Secretary**, VIT Pune — coordinated 200+ volunteers |
+| 🎓 | **B.Tech Computer Engineering**, VIT Pune — CGPA 8.69, graduating June 2026 |
+
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:6366F1,100:22D3EE"/>
+
+<div align="center">
+
+## `>` let's build something
+
+**Open to full-time Software Engineering roles — backend, full-stack, data, or ML.**
+Graduating June 2026 · Based in Pune, happy to relocate.
+
+<br/>
+
+<a href="mailto:rushabhrode@gmail.com"><img src="https://img.shields.io/badge/rushabhrode@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/></a>
+<a href="https://rushabhrode.vercel.app"><img src="https://img.shields.io/badge/rushabhrode.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117"/></a>
+<a href="https://www.linkedin.com/in/rushabhrode"><img src="https://img.shields.io/badge/in/rushabhrode-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117"/></a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:22D3EE,50:6366F1,100:0D1117&text=Thanks%20for%20scrolling&fontColor=FFFFFF&fontSize=26&fontAlignY=72&animation=twinkling"/>
