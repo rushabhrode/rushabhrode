@@ -262,7 +262,7 @@ Graduating June 2026 · Based in Pune, happy to relocate.
 <br/>
 
 <a href="mailto:rushabhrode@gmail.com"><img src="https://img.shields.io/badge/rushabhrode@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/></a>
-<a href="https://rushabhrode.vercel.app"><img src="https://img.shields.io/badge/rushabhrode.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117"/></a>
+<a href="https://www.rushabhrode.me"><img src="https://img.shields.io/badge/rushabhrode.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117"/></a>
 <a href="https://www.linkedin.com/in/rushabhrode"><img src="https://img.shields.io/badge/in/rushabhrode-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117"/></a>
 
 </div>
