@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://rushabhrode.vercel.app">
+<a href="https://www.rushabhrode.me">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1100&color=22D3EE&center=true&vCenter=true&width=780&lines=I+build+things+end+to+end.;Backend+%E2%86%92+Pipelines+%E2%86%92+Interfaces+%E2%86%92+Ship.;IEEE-Published+%C2%B7+AWS+Certified+Solutions+Architect;95%25-accuracy+ML+model+%C2%B7+500%2B+user+production+app;Open+to+full-time+roles+%C2%B7+Graduating+June+2026" alt="Typing SVG" />
 </a>
 
@@ -262,7 +262,7 @@ Graduating June 2026 · Based in Pune, happy to relocate.
 <br/>
 
 <a href="mailto:rushabhrode@gmail.com"><img src="https://img.shields.io/badge/rushabhrode@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/></a>
-<a href="https://www.rushabhrode.me"><img src="https://img.shields.io/badge/rushabhrode.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117"/></a>
+<a href="https://www.rushabhrode.me"><img src="https://img.shields.io/badge/https://www.rushabhrode.me-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117"/></a>
 <a href="https://www.linkedin.com/in/rushabhrode"><img src="https://img.shields.io/badge/in/rushabhrode-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117"/></a>
 
 </div>
